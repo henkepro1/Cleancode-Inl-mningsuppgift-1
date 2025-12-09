@@ -19,7 +19,7 @@ namespace Inlämningsuppgift1.Tests.Controllers
 
             Assert.IsType<BadRequestObjectResult>(controller.Register(req));
         }
-        //
+
         [Fact]
         public void Register_ShouldReturnConflict_WhenUserExists()
         {
